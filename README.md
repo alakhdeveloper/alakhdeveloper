@@ -15,6 +15,9 @@
   - Search, recommendations & automation services
 - **GenAI-powered eCommerce features**
   - AI search, LLM-driven chat assistants, personalization
+- 🤖 AI Tools I Use Daily:
+  - Claude · ChatGPT · GitHub Copilot · Microsoft Copilot · AI Agents · MCP (Model Context Protocol) 
+
 
 ---
 
