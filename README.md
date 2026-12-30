@@ -55,6 +55,13 @@
 
 ---
 
+---
+## Certificate/Badges:
+
+- Python:https://app.aifortechies.in/certificate/MFmPeq7vhrzXCaS  
+- Claude:https://academy.claude.com/badges/ae178d94-3790-48e7-a583-6dedb8ce75f3
+- AI/ML: https://ci3.googleusercontent.com/mail-sig/AIorK4xFGePvKT__eROIKl_jpV4mKCpSTCCm0r8TGNTUOgLcJrpHYrucK-RoyLwP3ESElHWIY8h3JPpjmHjo
+
 ## 💬 Ask Me About
 
 - Magento 2 / Adobe Commerce architecture
